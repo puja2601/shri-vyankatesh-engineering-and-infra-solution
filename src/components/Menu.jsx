@@ -11,7 +11,6 @@ const Menu = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  // Dropdown chya baher click kelyavar band karnyasathi (Desktop)
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (dropdownRef.current && !dropdownRef.current.contains(event.target)) {
@@ -117,7 +116,7 @@ const Menu = () => {
                         setIsProductOpen(false);
                         scrollToTop();
                       }}
-                      className="block px-2.5 py-1 rounded-lg text-[13px] font-semibold text-slate-700 hover:bg-amber-50 hover:text-[#00296b] transition-colors leading-snug"
+                      className="block px-2.5 py-1 xl:py-1.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-amber-50 hover:text-[#00296b] transition-colors leading-snug"
                     >
                       {item.name}
                     </Link>
@@ -138,7 +137,7 @@ const Menu = () => {
                         setIsProductOpen(false);
                         scrollToTop();
                       }}
-                      className="block px-2.5 py-1 rounded-lg text-[13px] font-semibold text-slate-700 hover:bg-amber-50 hover:text-[#00296b] transition-colors leading-snug"
+                      className="block px-2.5 py-1 xl:py-1.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-amber-50 hover:text-[#00296b] transition-colors leading-snug"
                     >
                       {item.name}
                     </Link>
