@@ -6,9 +6,7 @@ import "./index.css";
 import App from "./App.jsx";
 import Hero from "./Pages/Hero.jsx";
 import About from "./Pages/About.jsx";
-import Products from "./Pages/MheProducts.jsx";
 import Contact from "./Pages/Contact.jsx";
-import MheProdSec from "./components/MheProdSec.jsx";
 import MheProducts from "./Pages/MheProducts.jsx";
 import InfraProducts from "./Pages/InfraProducts.jsx";
 import ProdSec from "./components/ProdSec.jsx";
@@ -19,35 +17,39 @@ const allRoutes = createBrowserRouter([
     element: <App />,
     children: [
       {
-        path: "/home",
+        index: true,
         element: <Hero />,
       },
       {
-        path: "/about",
+        path: "home",
+        element: <Hero />,
+      },
+      {
+        path: "about",
         element: <About />,
       },
       {
-        path: "/products",
+        path: "products",
         element: <MheProducts />,
       },
       {
-        path: "/products/:slug",
+        path: "products/:slug",
         element: <MheProducts />,
       },
       {
-        path: "/infraproducts",
+        path: "infraproducts",
         element: <InfraProducts />,
       },
       {
-        path: "/infraproducts/:slug",
+        path: "infraproducts/:slug",
         element: <InfraProducts />,
       },
       {
-        path: "/prodinfo",
+        path: "prodinfo",
         element: <ProdSec />,
       },
       {
-        path: "/contact",
+        path: "contact",
         element: <Contact />,
       },
     ],
