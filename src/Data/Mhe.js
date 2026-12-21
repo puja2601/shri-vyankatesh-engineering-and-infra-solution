@@ -64,6 +64,11 @@ export const products = [
     image: "/images/engg/bopt1.png",
     link: "/products/battery-operated-platform-truck",
   },
+  {
+    title: "Truck Loader",
+    image: "/images/engg/tl1.jpeg",
+    link: "/products/truck-loader",
+  },
 ];
 
 export const prodDetails = [

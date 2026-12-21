@@ -2,7 +2,7 @@ import React, { useRef } from "react";
 import { Link } from "react-router-dom";
 import { Plus, ChevronLeft, ChevronRight } from "lucide-react";
 import { products } from "../Data/Mhe";
-import { infraProducts } from "../Data/EnggConst"; // तुमच्या फाइलमधील export च्या नावानुसार बदला
+import { infraProducts } from "../Data/EnggConst";
 
 const ProdSec = () => {
   const mheScrollRef = useRef(null);
