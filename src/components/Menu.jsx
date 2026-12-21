@@ -103,12 +103,12 @@ const Menu = () => {
           </button>
 
           {isProductOpen && (
-            <div className="absolute top-full -left-32 w-150 bg-white rounded-2xl shadow-2xl border border-slate-100 border-t-2 border-t-amber-400 p-5 z-50 grid grid-cols-2 gap-6">
+            <div className="absolute top-full -left-32 w-150 max-h-[calc(100vh-100px)] overflow-y-auto bg-white rounded-2xl shadow-2xl border border-slate-100 border-t-2 border-t-amber-400 p-4 z-50 grid grid-cols-2 gap-5">
               <div>
-                <div className="pb-2 mb-2 text-xs font-extrabold text-amber-600 uppercase tracking-wider border-b border-slate-100">
+                <div className="pb-1.5 mb-1.5 text-xs font-extrabold text-amber-600 uppercase tracking-wider border-b border-slate-100">
                   Material Handling Solutions
                 </div>
-                <div className="space-y-1">
+                <div className="space-y-0.5">
                   {materialHandlingItems.map((item, idx) => (
                     <Link
                       key={idx}
@@ -117,7 +117,7 @@ const Menu = () => {
                         setIsProductOpen(false);
                         scrollToTop();
                       }}
-                      className="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-amber-50 hover:text-[#00296b] transition-colors"
+                      className="block px-2.5 py-1 rounded-lg text-[13px] font-semibold text-slate-700 hover:bg-amber-50 hover:text-[#00296b] transition-colors leading-snug"
                     >
                       {item.name}
                     </Link>
@@ -126,10 +126,10 @@ const Menu = () => {
               </div>
 
               <div>
-                <div className="pb-2 mb-2 text-xs font-extrabold text-[#00296b] uppercase tracking-wider border-b border-slate-100">
+                <div className="pb-1.5 mb-1.5 text-xs font-extrabold text-[#00296b] uppercase tracking-wider border-b border-slate-100">
                   Construction & Shed Infra
                 </div>
-                <div className="space-y-1">
+                <div className="space-y-0.5">
                   {infraItems.map((item, idx) => (
                     <Link
                       key={idx}
@@ -138,7 +138,7 @@ const Menu = () => {
                         setIsProductOpen(false);
                         scrollToTop();
                       }}
-                      className="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-amber-50 hover:text-[#00296b] transition-colors"
+                      className="block px-2.5 py-1 rounded-lg text-[13px] font-semibold text-slate-700 hover:bg-amber-50 hover:text-[#00296b] transition-colors leading-snug"
                     >
                       {item.name}
                     </Link>
