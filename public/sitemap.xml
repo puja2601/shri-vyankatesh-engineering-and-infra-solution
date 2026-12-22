@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Main Pages -->
+  <url>
+    <loc>https://svenginfra.com/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://svenginfra.com/about</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://svenginfra.com/contact</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Material Handling Equipment (MHE) -->
+  <url><loc>https://svenginfra.com/products/scissor-lift</loc><priority>0.8</priority></url>
+  <url><loc>https://svenginfra.com/products/dock-levelers</loc><priority>0.8</priority></url>
+  <url><loc>https://svenginfra.com/products/dock-ramps</loc><priority>0.8</priority></url>
+  <url><loc>https://svenginfra.com/products/goods-lifts</loc><priority>0.8</priority></url>
+  <url><loc>https://svenginfra.com/products/conveyor-systems</loc><priority>0.8</priority></url>
+  <url><loc>https://svenginfra.com/products/drum-lifter</loc><priority>0.7</priority></url>
+  <url><loc>https://svenginfra.com/products/pallet-truck</loc><priority>0.7</priority></url>
+  <url><loc>https://svenginfra.com/products/stacker</loc><priority>0.7</priority></url>
+  <url><loc>https://svenginfra.com/products/vrc</loc><priority>0.8</priority></url>
+  <url><loc>https://svenginfra.com/products/stainless-steel-stacker</loc><priority>0.7</priority></url>
+  <url><loc>https://svenginfra.com/products/cranes</loc><priority>0.8</priority></url>
+  <url><loc>https://svenginfra.com/products/aerial-work-platform</loc><priority>0.7</priority></url>
+  <url><loc>https://svenginfra.com/products/battery-operated-platform-truck</loc><priority>0.7</priority></url>
+  <url><loc>https://svenginfra.com/products/truck-loader</loc><priority>0.7</priority></url>
+
+  <!-- Construction & Shed Infra -->
+  <url><loc>https://svenginfra.com/infraproducts/commercial-factory-storage-shed</loc><priority>0.8</priority></url>
+  <url><loc>https://svenginfra.com/infraproducts/industrial-shed-warehouse</loc><priority>0.8</priority></url>
+  <url><loc>https://svenginfra.com/infraproducts/pre-engineered-building-peb</loc><priority>0.8</priority></url>
+  <url><loc>https://svenginfra.com/infraproducts/industrial-mezzanine-floors</loc><priority>0.8</priority></url>
+  <url><loc>https://svenginfra.com/infraproducts/grills-industrial-heavy-duty-gates</loc><priority>0.7</priority></url>
+  <url><loc>https://svenginfra.com/infraproducts/civil-construction</loc><priority>0.7</priority></url>
+</urlset>
