@@ -228,29 +228,35 @@ const MobileMenu = ({ materialHandlingItems, infraItems, scrollToTop }) => {
                 </div>
 
                 {/* Social Icons */}
-                {/* <div className="flex items-center gap-2.5 pt-2">
+                <div className="flex items-center gap-2.5 pt-2">
                   <a
-                    href="#"
+                    href="https://www.facebook.com/profile.php?id=61597725760531"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     aria-label="Facebook"
                     className="w-9 h-9 rounded-lg border border-slate-200 text-[#00296b] hover:bg-[#00296b] hover:text-white hover:border-[#00296b] flex items-center justify-center transition"
                   >
                     <FaFacebookF size={15} />
                   </a>
                   <a
-                    href="#"
+                    href="https://www.instagram.com/svenginfra_official/"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     aria-label="Instagram"
                     className="w-9 h-9 rounded-lg border border-slate-200 text-[#00296b] hover:bg-[#00296b] hover:text-white hover:border-[#00296b] flex items-center justify-center transition"
                   >
                     <FaInstagram size={15} />
                   </a>
                   <a
-                    href="#"
+                    href="https://www.linkedin.com/in/shri-vyankatesh-engg-and-infra-solutions/"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     aria-label="LinkedIn"
                     className="w-9 h-9 rounded-lg border border-slate-200 text-[#00296b] hover:bg-[#00296b] hover:text-white hover:border-[#00296b] flex items-center justify-center transition"
                   >
                     <FaLinkedinIn size={15} />
                   </a>
-                </div> */}
+                </div>
               </div>
             </div>
           </div>

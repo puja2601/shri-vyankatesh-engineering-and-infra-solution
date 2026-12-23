@@ -50,18 +50,22 @@ const Footer = () => {
             </p>
 
             {/* Social Media Icons */}
-            {/* <div className="flex items-center gap-3 pt-2">
+            <div className="flex items-center gap-3 pt-2">
               <a
-                href="#"
+                href="https://www.facebook.com/profile.php?id=61597725760531"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Facebook"
-                className="w-10 h-10  rounded-full flex items-center justify-center text-white hover:bg-amber-500 hover:border-amber-500 hover:text-[#071326] transition"
+                className="w-10 h-10 rounded-full flex items-center justify-center text-white hover:bg-amber-500 hover:border-amber-500 hover:text-[#071326] transition"
               >
                 <span className="text-xs font-bold">
                   <FaFacebook size={30} />
                 </span>
               </a>
               <a
-                href="#"
+                href="https://www.instagram.com/svenginfra_official/"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Instagram"
                 className="w-10 h-10 rounded-full flex items-center justify-center text-white hover:bg-amber-500 hover:border-amber-500 hover:text-[#071326] transition"
               >
@@ -70,15 +74,17 @@ const Footer = () => {
                 </span>
               </a>
               <a
-                href="#"
+                href="https://www.linkedin.com/in/shri-vyankatesh-engg-and-infra-solutions/"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="LinkedIn"
-                className="w-10 h-10  rounded-full flex items-center justify-center text-white hover:bg-amber-500 hover:border-amber-500 hover:text-[#071326] transition"
+                className="w-10 h-10 rounded-full flex items-center justify-center text-white hover:bg-amber-500 hover:border-amber-500 hover:text-[#071326] transition"
               >
                 <span className="text-xs font-bold">
                   <FaLinkedin size={30} />
                 </span>
               </a>
-            </div> */}
+            </div>
           </div>
 
           {/* Column 2: Quick Links */}
